@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   ios:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +27,7 @@ jobs:
       - name: Test on simulator
         run: >-
           xcodebuild test -project ios/BMusic.xcodeproj -scheme BMusic
-          -destination 'platform=iOS Simulator,name=iPhone 16'
+          -destination 'platform=iOS Simulator,name=iPhone 17'
           -only-testing:BMusicCoreTests -only-testing:BMusicTests
       - name: Build unsigned device app
         run: >-
